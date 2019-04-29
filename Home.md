@@ -14,6 +14,10 @@ This sample code is made available under a modified MIT license. See the LICENSE
 
 In order to get metrics from the PostGresDB, this demo assumes the PostGresDB V 9.2+ is installed on the same machine as CollectD and CloudWatch agent.
 
+## Installation
+
+
+
 ## Post Installation Steps
 
 1. The OS user name of CollectD Process must match with the PostGres User name. You may instead choose
