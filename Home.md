@@ -16,7 +16,12 @@ In order to get metrics from the PostGresDB, this demo assumes the PostGresDB V 
 
 ## Installation
 
-
+Execute the /resources/install.sh in this repository 
+The above script will install below -
+1. CloudWatch Agent
+2. CollectD agent
+3. Jar file having Statd calls demoing the RESTful service
+4. Run a test calling the endpoints of RestFul service
 
 ## Post Installation Steps
 
