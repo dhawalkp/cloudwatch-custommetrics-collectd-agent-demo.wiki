@@ -8,7 +8,7 @@ This sample code is made available under a modified MIT license. See the LICENSE
 
 ## Architecture
 
-
+![](https://github.com/dhawalkp/cloudwatch-custommetrics-collectd-agent-demo/blob/master/Cliosoft%20Monitoring.jpg)
 
 ## Pre-Requisites before running the installation script
 
